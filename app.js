@@ -78,8 +78,12 @@ async function fetchBuf(url){
   // Cópia de publicação: os pedaços binários do modelo vão como texto base64
   // (arquivo .bin.b64) e são decodificados aqui, no navegador do visitante.
   const realUrl=url.endsWith('.bin')?url+'.b64':url;
-  const r=await fetch(realUrl); if(!r.ok) throw new Error('Não consegui baixar '+realUrl+' ('+r.status+')');
-  const text=await r.text(); loadedBytes+=text.length; setProgress();
+  let r=await fetch(realUrl); let text='';
+  if(r.ok){ text=await r.text(); }
+  else{ // pedaço grande dividido em .part0, .part1, ... para caber no envio ao GitHub
+    for(let i=0;;i++){ const pr=await fetch(realUrl+'.part'+i); if(!pr.ok){ if(i===0) throw new Error('Não consegui baixar '+realUrl+' ('+r.status+')'); break; } text+=await pr.text(); }
+  }
+  loadedBytes+=text.length; setProgress();
   const clean=text.replace(/\s+/g,'');
   const bin=atob(clean); const bytes=new Uint8Array(bin.length);
   for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
