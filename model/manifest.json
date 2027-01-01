@@ -1,0 +1,517 @@
+{
+ "tiers": {
+  "leve": {
+   "vocab": 16000,
+   "orders": {
+    "2": {
+     "contexts": 15997,
+     "transitions": 156163,
+     "shards": 1,
+     "minCount": 2,
+     "topK": 10
+    },
+    "3": {
+     "contexts": 338244,
+     "transitions": 852436,
+     "shards": 4,
+     "minCount": 3,
+     "topK": 8
+    }
+   },
+   "files": [
+    {
+     "name": "o2-0.bin.b64",
+     "bytes": 910976
+    },
+    {
+     "name": "o3-0.bin.b64",
+     "bytes": 2292769
+    },
+    {
+     "name": "o3-1.bin.b64",
+     "bytes": 2298377
+    },
+    {
+     "name": "o3-2.bin.b64",
+     "bytes": 2409198
+    },
+    {
+     "name": "o3-3.bin.b64",
+     "bytes": 2365122
+    },
+    {
+     "name": "unigram.bin.b64",
+     "bytes": 21550
+    },
+    {
+     "name": "vocab.json",
+     "bytes": 167662
+    }
+   ],
+   "totalBytes": 10465654,
+   "largestFile": 2409198
+  },
+  "media": {
+   "vocab": 32000,
+   "orders": {
+    "2": {
+     "contexts": 31993,
+     "transitions": 329656,
+     "shards": 1,
+     "minCount": 2,
+     "topK": 12
+    },
+    "3": {
+     "contexts": 739538,
+     "transitions": 1861852,
+     "shards": 4,
+     "minCount": 2,
+     "topK": 10
+    },
+    "4": {
+     "contexts": 567226,
+     "transitions": 884900,
+     "shards": 8,
+     "minCount": 3,
+     "topK": 8
+    }
+   },
+   "files": [
+    {
+     "name": "o2-0.bin.b64",
+     "bytes": 1891924
+    },
+    {
+     "name": "o3-0.bin.b64",
+     "bytes": 4988790
+    },
+    {
+     "name": "o3-1.bin.b64",
+     "bytes": 5040951
+    },
+    {
+     "name": "o3-2.bin.b64",
+     "bytes": 5267938
+    },
+    {
+     "name": "o3-3.bin.b64",
+     "bytes": 5171148
+    },
+    {
+     "name": "o4-0.bin.b64",
+     "bytes": 1431191
+    },
+    {
+     "name": "o4-1.bin.b64",
+     "bytes": 1685133
+    },
+    {
+     "name": "o4-2.bin.b64",
+     "bytes": 2149276
+    },
+    {
+     "name": "o4-3.bin.b64",
+     "bytes": 1796976
+    },
+    {
+     "name": "o4-4.bin.b64",
+     "bytes": 1753381
+    },
+    {
+     "name": "o4-5.bin.b64",
+     "bytes": 1636184
+    },
+    {
+     "name": "o4-6.bin.b64",
+     "bytes": 1539148
+    },
+    {
+     "name": "o4-7.bin.b64",
+     "bytes": 1514136
+    },
+    {
+     "name": "unigram.bin.b64",
+     "bytes": 43095
+    },
+    {
+     "name": "vocab.json",
+     "bytes": 343460
+    }
+   ],
+   "totalBytes": 36252731,
+   "largestFile": 5267938
+  },
+  "grande": {
+   "vocab": 50000,
+   "orders": {
+    "2": {
+     "contexts": 49955,
+     "transitions": 486370,
+     "shards": 1,
+     "minCount": 2,
+     "topK": 16
+    },
+    "3": {
+     "contexts": 821164,
+     "transitions": 2059135,
+     "shards": 8,
+     "minCount": 2,
+     "topK": 12
+    },
+    "4": {
+     "contexts": 1477348,
+     "transitions": 2277686,
+     "shards": 16,
+     "minCount": 2,
+     "topK": 10
+    }
+   },
+   "files": [
+    {
+     "name": "o2-0.bin.b64",
+     "bytes": 2839506
+    },
+    {
+     "name": "o3-0.bin.b64",
+     "bytes": 2567647
+    },
+    {
+     "name": "o3-1.bin.b64",
+     "bytes": 2822102
+    },
+    {
+     "name": "o3-2.bin.b64",
+     "bytes": 3177275
+    },
+    {
+     "name": "o3-3.bin.b64",
+     "bytes": 2878020
+    },
+    {
+     "name": "o3-4.bin.b64",
+     "bytes": 2971025
+    },
+    {
+     "name": "o3-5.bin.b64",
+     "bytes": 2760431
+    },
+    {
+     "name": "o3-6.bin.b64",
+     "bytes": 2696236
+    },
+    {
+     "name": "o3-7.bin.b64",
+     "bytes": 2822207
+    },
+    {
+     "name": "o4-0.bin.b64",
+     "bytes": 1681509
+    },
+    {
+     "name": "o4-1.bin.b64",
+     "bytes": 2542922
+    },
+    {
+     "name": "o4-10.bin.b64",
+     "bytes": 1860162
+    },
+    {
+     "name": "o4-11.bin.b64",
+     "bytes": 1757332
+    },
+    {
+     "name": "o4-12.bin.b64",
+     "bytes": 1701673
+    },
+    {
+     "name": "o4-13.bin.b64",
+     "bytes": 1731460
+    },
+    {
+     "name": "o4-14.bin.b64",
+     "bytes": 1670371
+    },
+    {
+     "name": "o4-15.bin.b64",
+     "bytes": 1779439
+    },
+    {
+     "name": "o4-2.bin.b64",
+     "bytes": 3484161
+    },
+    {
+     "name": "o4-3.bin.b64",
+     "bytes": 2755297
+    },
+    {
+     "name": "o4-4.bin.b64",
+     "bytes": 2840856
+    },
+    {
+     "name": "o4-5.bin.b64",
+     "bytes": 2546000
+    },
+    {
+     "name": "o4-6.bin.b64",
+     "bytes": 2356807
+    },
+    {
+     "name": "o4-7.bin.b64",
+     "bytes": 2278076
+    },
+    {
+     "name": "o4-8.bin.b64",
+     "bytes": 2134866
+    },
+    {
+     "name": "o4-9.bin.b64",
+     "bytes": 1944743
+    },
+    {
+     "name": "unigram.bin.b64",
+     "bytes": 67335
+    },
+    {
+     "name": "vocab.json",
+     "bytes": 543601
+    }
+   ],
+   "totalBytes": 61211059,
+   "largestFile": 3484161
+  },
+  "maxima": {
+   "vocab": 65536,
+   "orders": {
+    "2": {
+     "contexts": 65527,
+     "transitions": 1147955,
+     "shards": 1,
+     "minCount": 1,
+     "topK": 24
+    },
+    "3": {
+     "contexts": 861787,
+     "transitions": 2327197,
+     "shards": 16,
+     "minCount": 2,
+     "topK": 20
+    },
+    "4": {
+     "contexts": 1518901,
+     "transitions": 2445535,
+     "shards": 32,
+     "minCount": 2,
+     "topK": 20
+    }
+   },
+   "files": [
+    {
+     "name": "o2-0.bin.b64",
+     "bytes": 5784921
+    },
+    {
+     "name": "o3-0.bin.b64",
+     "bytes": 1360442
+    },
+    {
+     "name": "o3-1.bin.b64",
+     "bytes": 1655124
+    },
+    {
+     "name": "o3-10.bin.b64",
+     "bytes": 1374606
+    },
+    {
+     "name": "o3-11.bin.b64",
+     "bytes": 1422775
+    },
+    {
+     "name": "o3-12.bin.b64",
+     "bytes": 1356677
+    },
+    {
+     "name": "o3-13.bin.b64",
+     "bytes": 1309966
+    },
+    {
+     "name": "o3-14.bin.b64",
+     "bytes": 1349971
+    },
+    {
+     "name": "o3-15.bin.b64",
+     "bytes": 1299576
+    },
+    {
+     "name": "o3-2.bin.b64",
+     "bytes": 2060380
+    },
+    {
+     "name": "o3-3.bin.b64",
+     "bytes": 1673086
+    },
+    {
+     "name": "o3-4.bin.b64",
+     "bytes": 1876593
+    },
+    {
+     "name": "o3-5.bin.b64",
+     "bytes": 1669232
+    },
+    {
+     "name": "o3-6.bin.b64",
+     "bytes": 1567908
+    },
+    {
+     "name": "o3-7.bin.b64",
+     "bytes": 1718851
+    },
+    {
+     "name": "o3-8.bin.b64",
+     "bytes": 1400119
+    },
+    {
+     "name": "o3-9.bin.b64",
+     "bytes": 1393974
+    },
+    {
+     "name": "o4-0.bin.b64",
+     "bytes": 755573
+    },
+    {
+     "name": "o4-1.bin.b64",
+     "bytes": 1683331
+    },
+    {
+     "name": "o4-10.bin.b64",
+     "bytes": 1095095
+    },
+    {
+     "name": "o4-11.bin.b64",
+     "bytes": 1051540
+    },
+    {
+     "name": "o4-12.bin.b64",
+     "bytes": 976089
+    },
+    {
+     "name": "o4-13.bin.b64",
+     "bytes": 1002159
+    },
+    {
+     "name": "o4-14.bin.b64",
+     "bytes": 957719
+    },
+    {
+     "name": "o4-15.bin.b64",
+     "bytes": 1044926
+    },
+    {
+     "name": "o4-16.bin.b64",
+     "bytes": 982638
+    },
+    {
+     "name": "o4-17.bin.b64",
+     "bytes": 968526
+    },
+    {
+     "name": "o4-18.bin.b64",
+     "bytes": 912026
+    },
+    {
+     "name": "o4-19.bin.b64",
+     "bytes": 923355
+    },
+    {
+     "name": "o4-2.bin.b64",
+     "bytes": 2736361
+    },
+    {
+     "name": "o4-20.bin.b64",
+     "bytes": 864156
+    },
+    {
+     "name": "o4-21.bin.b64",
+     "bytes": 897987
+    },
+    {
+     "name": "o4-22.bin.b64",
+     "bytes": 915808
+    },
+    {
+     "name": "o4-23.bin.b64",
+     "bytes": 850372
+    },
+    {
+     "name": "o4-24.bin.b64",
+     "bytes": 841500
+    },
+    {
+     "name": "o4-25.bin.b64",
+     "bytes": 874628
+    },
+    {
+     "name": "o4-26.bin.b64",
+     "bytes": 835868
+    },
+    {
+     "name": "o4-27.bin.b64",
+     "bytes": 773875
+    },
+    {
+     "name": "o4-28.bin.b64",
+     "bytes": 797311
+    },
+    {
+     "name": "o4-29.bin.b64",
+     "bytes": 797129
+    },
+    {
+     "name": "o4-3.bin.b64",
+     "bytes": 1963024
+    },
+    {
+     "name": "o4-30.bin.b64",
+     "bytes": 779058
+    },
+    {
+     "name": "o4-31.bin.b64",
+     "bytes": 795594
+    },
+    {
+     "name": "o4-4.bin.b64",
+     "bytes": 2093254
+    },
+    {
+     "name": "o4-5.bin.b64",
+     "bytes": 1741051
+    },
+    {
+     "name": "o4-6.bin.b64",
+     "bytes": 1538222
+    },
+    {
+     "name": "o4-7.bin.b64",
+     "bytes": 1505519
+    },
+    {
+     "name": "o4-8.bin.b64",
+     "bytes": 1373807
+    },
+    {
+     "name": "o4-9.bin.b64",
+     "bytes": 1144120
+    },
+    {
+     "name": "unigram.bin.b64",
+     "bytes": 88258
+    },
+    {
+     "name": "vocab.json",
+     "bytes": 717525
+    }
+   ],
+   "totalBytes": 67551605,
+   "largestFile": 5784921
+  }
+ }
+}
